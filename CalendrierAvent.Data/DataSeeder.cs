@@ -56,7 +56,7 @@ namespace CalendrierAvent.Data
                 return;
             }
 
-            List<Participant> participants = new List<Participant>
+            List<Participant> Participants = new List<Participant>
             {
                 new Participant
                 {

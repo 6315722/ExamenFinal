@@ -110,7 +110,19 @@ namespace CalendrierAvent.ViewModels.Pages
             {
                 CaseCalendrierViewModel caseVM = new CaseCalendrierViewModel(uneCase);
                 Cases.Add(caseVM);
+                
             }
+
+            foreach (CaseCalendrierViewModel caseVM in Cases)
+            {
+                if (caseVM.Jour <= date.Day && date.Month == 12)
+                {
+                    caseVM.EstDebloquee = true;
+                }
+            }
+
+            
+                    
 
             // Cases déjà ouvertes par le participant sélectionné et total de ses points
             if (ParticipantSelectionne == null)
