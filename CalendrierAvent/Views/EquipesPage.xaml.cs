@@ -72,6 +72,22 @@ namespace CalendrierAvent.Views
             {
                 return;
             }
+            ContentDialog dialogue = new ContentDialog
+            {
+                Title = "Supprimer la demande",
+                Content = $"Voulez-vous vraiment supprimer la demande « {ViewModel.EquipeSelectionnee.Nom} » ?",
+                PrimaryButtonText = "Supprimer",
+                CloseButtonText = "Annuler",
+                DefaultButton = ContentDialogButton.Close,
+                XamlRoot = this.XamlRoot
+            };
+
+            ContentDialogResult resultat = await dialogue.ShowAsync();
+
+            if (resultat == ContentDialogResult.Primary)
+            {
+                ViewModel.SupprimerEquipe();
+            }
 
             string nomEquipe = ViewModel.EquipeSelectionnee.Nom;
         }

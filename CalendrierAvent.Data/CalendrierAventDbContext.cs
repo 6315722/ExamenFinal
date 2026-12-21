@@ -79,6 +79,8 @@ namespace CalendrierAvent.Data
                 .OnDelete(DeleteBehavior.SetNull);
 
             // TODO: Question 7 : relation N:M Participant – Case
+           
+
         }
     }
 }

@@ -2,6 +2,7 @@
 using CalendrierAvent.Data.Data;
 using CalendrierAvent.Data.Models;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.VisualStudio.TestPlatform.Common.Telemetry;
 
 namespace CalendrierAvent.Tests
 {
@@ -23,6 +24,14 @@ namespace CalendrierAvent.Tests
             context.Database.EnsureCreated();
 
             return context;
+
+        }
+
+        [Fact]
+        public void SupprimerEquipe_AvecParticipants_EquipeSupprimeeConserveParticipant()
+        {
+            CreerContexte();
+            Equipe equipe = new Equipe(1,"classeTest",);
         }
     }
 }

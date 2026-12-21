@@ -53,8 +53,11 @@ namespace CalendrierAvent.Data
             // Seulement si la table est vide
             if (_context.Participants.Any())
             {
+                
                 return;
             }
+
+            
 
             List<Participant> Participants = new List<Participant>
             {

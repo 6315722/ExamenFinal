@@ -1,4 +1,5 @@
 ﻿using CalendrierAvent.Data;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.UI.Xaml;
 
 // To learn more about WinUI, the WinUI project structure,
@@ -42,6 +43,7 @@ namespace CalendrierAvent
             //      Update-Database -StartupProject CalendrierAvent.Data
             // L'application n'applique pas les migrations : elle ajoute seulement les données initiales.
             using CalendrierAventDbContext context = new CalendrierAventDbContext();
+            context.Database.Migrate();
 
             DataSeeder seeder = new DataSeeder(context);
             seeder.Seed();

@@ -72,8 +72,8 @@
                                 <ItemsView.Resources>
                                     <SolidColorBrush x:Key="ItemContainerPointerOverBackground" Color="Transparent" />
                                 </ItemsView.Resources>
-                            </ItemsView>
-                        </StackPanel> -->
+                            </ItemsView> -->
+                        </StackPanel> 
 
                         <StackPanel>
                             <TextBox
