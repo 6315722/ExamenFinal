@@ -63,7 +63,17 @@
                                 Header="Jour (1 à 24)"
                                 SpinButtonPlacementMode="Inline"
                                 Value="{x:Bind ViewModel.NouvelleCase.Jour}" />
-                        </StackPanel>
+                           
+                            <!-- Affichage derreur crash l'app
+                            <ItemsView
+                                AutomationProperties.Name="Erreurs du Jour"
+                                Foreground="{StaticResource CouleurErreurBrush}"
+                                ItemsSource="{x:Bind ViewModel.NouvelleCase.GetErrors('Jour'), Mode=OneWay}">
+                                <ItemsView.Resources>
+                                    <SolidColorBrush x:Key="ItemContainerPointerOverBackground" Color="Transparent" />
+                                </ItemsView.Resources>
+                            </ItemsView>
+                        </StackPanel> -->
 
                         <StackPanel>
                             <TextBox
