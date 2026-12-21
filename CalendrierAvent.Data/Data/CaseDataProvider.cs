@@ -46,6 +46,8 @@ namespace CalendrierAvent.Data.Data
         /// <returns>Vrai si l'ouverture a été enregistrée, faux si elle est refusée</returns>
         public bool OuvrirCase(int participantId, int caseId)
         {
+            
+
             return false;
         }
 
@@ -56,6 +58,7 @@ namespace CalendrierAvent.Data.Data
         /// <returns>La liste des identifiants des cases ouvertes</returns>
         public List<int> GetIdsCasesOuvertes(int participantId)
         {
+
             return new List<int>();
         }
 

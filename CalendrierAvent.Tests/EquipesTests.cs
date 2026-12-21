@@ -3,6 +3,7 @@ using CalendrierAvent.Data.Data;
 using CalendrierAvent.Data.Models;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.VisualStudio.TestPlatform.Common.Telemetry;
+using Newtonsoft.Json.Linq;
 
 namespace CalendrierAvent.Tests
 {
@@ -30,8 +31,19 @@ namespace CalendrierAvent.Tests
         [Fact]
         public void SupprimerEquipe_AvecParticipants_EquipeSupprimeeConserveParticipant()
         {
+            Participant participant = new Participant();
+
             CreerContexte();
-            Equipe equipe = new Equipe(1,"classeTest",);
+            Equipe equipe = new Equipe();
+
+            //Je comprend qui fait ajouter le participant a l'equipe, SaveChanges
+            //Act : supprimer l'equipe 
+            //assert: assert que lequipe n'existe plus, assert le EquipeId du participant a null, CloseConnection et Dispose
+            //Manque de temps
+
+
+
+
         }
     }
 }

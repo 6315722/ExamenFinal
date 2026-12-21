@@ -140,6 +140,12 @@ namespace CalendrierAvent.ViewModels.Pages
             TotalPoints = _caseDataProvider.GetTotalPoints(ParticipantSelectionne.Id);
         }
 
+        /// <summary>
+        /// Permet l'ouverture d'une case, seulement si le participant est choisi et que la case est débloquer.
+        /// Le total des points est donc mis a jour.
+        /// </summary>
+        /// <param name="caseVM"></param>
+        /// <returns>Retourne Vrai si la case a ete ouverte, False si elle est bloquer ou le participant n'est pas choisis</returns>
         public bool OuvrirCase(CaseCalendrierViewModel caseVM)
         {
             if (ParticipantSelectionne == null)
