@@ -1,4 +1,5 @@
-﻿using CalendrierAvent.Data.Models;
+﻿using CalendrierAvent.Data.Data;
+using CalendrierAvent.Data.Models;
 using CalendrierAvent.Data.Models.EnumPersonnalises;
 
 namespace CalendrierAvent.Data
@@ -54,6 +55,40 @@ namespace CalendrierAvent.Data
             {
                 return;
             }
+
+            List<Participant> participants = new List<Participant>
+            {
+                new Participant
+                {
+                    Prenom = "Bob",
+                    Nom = "Tremblay",
+                    EquipeId = 1
+
+
+                },
+                 new Participant
+                {
+                    Prenom = "Alice",
+                    Nom = "Simard",
+                    EquipeId = 2
+
+                },
+                  new Participant
+                {
+                    Prenom = "Jean",
+                    Nom = "Richard",
+                    EquipeId = null
+
+                },
+                   new Participant
+                {
+                    Prenom = "Olivier",
+                    Nom = "Gingras",
+                    EquipeId = null
+
+                },
+
+            };
         }
 
         /// <summary>
