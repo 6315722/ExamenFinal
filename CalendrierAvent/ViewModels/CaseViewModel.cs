@@ -1,5 +1,6 @@
 ﻿using CalendrierAvent.Data.Models;
 using CalendrierAvent.Data.Models.EnumPersonnalises;
+using System.ComponentModel.DataAnnotations;
 
 namespace CalendrierAvent.ViewModels
 {
@@ -18,6 +19,8 @@ namespace CalendrierAvent.ViewModels
 
         public int Id => _case.Id;
 
+
+        
         public int Jour
         {
             get => _case.Jour;
